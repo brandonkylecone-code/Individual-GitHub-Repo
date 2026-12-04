@@ -150,4 +150,21 @@ smart-waste-sorter/
 
 ## 👨‍💻 My Contributions
 
-For this
+Although this was a team project, my primary role focused on the development and optimization of the AI classification system.
+
+### AI Model Development
+- Developed the original waste classification workflow used before deployment.
+- Helped design the logic and prompting strategy used to classify items as **Trash** or **Recycling**.
+- Contributed to the integration of the vision-language model into the overall system architecture.
+
+### Testing & Optimization
+- Conducted extensive testing using a variety of recyclable and non-recyclable items.
+- Tweaked and refined the backend code to improve classification accuracy.
+- Evaluated model responses under different conditions, including lighting, camera angles, and object placement.
+- Identified and corrected sources of inconsistent classifications.
+- Assisted in improving the reliability and consistency of model predictions.
+
+### Validation & Quality Assurance
+- Tested the complete workflow from image capture to final classification.
+- Verified communication between the Flask backend and the llama.cpp API.
+- Documented model behavior and recommended improvements based on testing results.
