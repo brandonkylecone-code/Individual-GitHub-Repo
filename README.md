@@ -135,59 +135,6 @@ smart-waste-sorter/
 
 ---
 
-## 🔧 Installation
-
-### Clone the Repository
-
-```bash
-git clone https://github.com/yourusername/smart-waste-sorter.git
-
-cd smart-waste-sorter
-```
-
-### Create a Virtual Environment
-
-```bash
-python -m venv venv
-```
-
-### Activate the Environment
-
-#### Windows
-
-```bash
-venv\Scripts\activate
-```
-
-#### Linux/macOS
-
-```bash
-source venv/bin/activate
-```
-
-### Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Running the Application
-
-Start the Flask server:
-
-```bash
-python app.py
-```
-
-Open your browser and navigate to:
-
-```text
-http://localhost:5000
-```
-
----
 
 ## 🧠 AI Model Information
 
